@@ -1,0 +1,23 @@
+[[mods]]
+modId = "riku"
+version = "1.0.0"
+displayName = "Riku Technology"
+logoFile = "riku.png"
+credits = "Built with love"
+authors = "Riku Dev"
+description = '''
+A technology progression mod featuring four ages: Stone, Steam, Electricity, and Nuclear.
+Progress through the ages by crafting and building increasingly advanced machinery.
+'''
+[[dependencies.riku]]
+    modId = "neoforge"
+    mandatory = true
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+[[dependencies.riku]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.21.1,1.21.2)"
+    ordering = "NONE"
+    side = "BOTH"

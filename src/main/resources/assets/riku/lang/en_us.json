@@ -1,0 +1,47 @@
+{
+  "creativetab.riku": "Riku Technology",
+
+  "item.riku.plant_fiber": "Plant Fiber",
+  "item.riku.stone_core": "Stone Core",
+  "item.riku.crude_pickaxe": "Crude Pickaxe",
+  "item.riku.flint_hatchet": "Flint Hatchet",
+  "item.riku.stone_blade": "Stone Blade",
+
+  "item.riku.bronze_ingot": "Bronze Ingot",
+  "item.riku.steam_core": "Steam Core",
+  "item.riku.bronze_pickaxe": "Bronze Pickaxe",
+  "item.riku.bronze_axe": "Bronze Axe",
+  "item.riku.bronze_sword": "Bronze Sword",
+  "item.riku.gear": "Gear",
+
+  "item.riku.copper_coil": "Copper Coil",
+  "item.riku.circuit_board": "Circuit Board",
+  "item.riku.battery": "Battery",
+  "item.riku.motor": "Motor",
+  "item.riku.electric_pickaxe": "Electric Pickaxe",
+
+  "item.riku.uranium_ingot": "Uranium Ingot",
+  "item.riku.plutonium_ingot": "Plutonium Ingot",
+  "item.riku.nuclear_core": "Nuclear Core",
+  "item.riku.fuel_rod": "Fuel Rod",
+  "item.riku.nuclear_pickaxe": "Nuclear Pickaxe",
+
+  "block.riku.campfire_furnace": "Campfire Furnace",
+  "block.riku.crushed_stone": "Crushed Stone",
+  "block.riku.bronze_block": "Block of Bronze",
+  "block.riku.boiler": "Boiler",
+  "block.riku.steam_furnace": "Steam Furnace",
+  "block.riku.generator": "Generator",
+  "block.riku.solar_panel": "Solar Panel",
+  "block.riku.cable": "Cable",
+  "block.riku.electric_furnace": "Electric Furnace",
+  "block.riku.uranium_ore": "Uranium Ore",
+  "block.riku.nuclear_reactor": "Nuclear Reactor",
+  "block.riku.reinforced_glass": "Reinforced Glass",
+  "block.riku.radioactive_waste": "Radioactive Waste",
+
+  "age.riku.stone": "§7Stone Age",
+  "age.riku.steam": "§6Steam Age",
+  "age.riku.electricity": "§bElectricity Age",
+  "age.riku.nuclear": "§aNuclear Age"
+}
